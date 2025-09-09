@@ -20,8 +20,7 @@
     </style>
 </head>
 <body>
-    <!-- Change the src URL to your image link -->
-    <img src="https://example.com/your-image.jpg" alt="Image">
+    <https://media.discordapp.net/attachments/1372751977959784620/1413943756595396788/fnaf_days_87_teaser_newspaper_missing_kids.png?ex=68c110fd&is=68bfbf7d&hm=b8357fc37e054f66f3409fa2fae9098b2ca5c38cc853cc8b43b54b3f55c2cb74&=&format=webp&quality=lossless&width=822&height=462>
 </body>
 </html>
 
